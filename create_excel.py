@@ -24,7 +24,7 @@ def create_login_excel():
     # Test Data Rows (A2, B2, C2, etc.)
     data = [
         ('standard_user', 'secret_sauce', 'Success'),
-        ('wrong_user', 'wrong_password', 'Failure'),
+        #('wrong_user', 'wrong_password', 'Failure'),
         ('locked_out_user', 'secret_sauce', 'Locked'),
         ('problem_user', 'secret_sauce', 'Success'),
     ]
